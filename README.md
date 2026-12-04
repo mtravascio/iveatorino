@@ -113,6 +113,29 @@ Si aggiunge una costante con il contenuto, una voce in `PAGES` e una in `NAV`; p
    `<img src="assets/img/nome.jpg" alt="descrizione vera della foto">`
 3. L'`alt` non è un dettaglio: serve a chi non vede l'immagine e ai motori di ricerca.
 
+## La diretta di Radio Maria
+
+Nella pagina `preghiera.html`, sezione `id="diretta"`, c'è un lettore audio che trasmette
+la diretta di Radio Maria. Non è un iframe: è un `<audio>` nativo con lo stream AAC.
+
+```
+https://dreamsiteradiocp4.com/proxy/rmitaliamontecarlo?mp=/stream
+```
+
+- **Solo HTTPS.** I due mount MP3 (`dreamsiteradiocp.com:8092`, `dreamsiteradiocp2.com:8016`)
+  sono in HTTP e un sito HTTPS li blocca (mixed content). Non usarli.
+- **`preload="none"`** è voluto: finché l'utente non preme play il browser non apre nessuna
+  connessione verso Radio Maria, quindi nessun dato di terzi (e nessun problema di privacy).
+- **Non è un indirizzo ufficiale.** È il mount usato dal player pubblico di Radio Maria; può
+  cambiare senza preavviso. Se un giorno non suona: aprire
+  `https://www.radiomaria.it/ascolta-la-diretta`, guardare l'`<iframe>` nella pagina (è
+  `dreamsiteradioplayer.it/plit/radiomariait`), oppure tornare all'iframe ufficiale.
+- Se l'indirizzo cambia, la nota sotto il lettore rimanda comunque al sito di Radio Maria:
+  il visitatore non resta a mani vuote.
+- Il logo è in `docs/assets/img/radio-maria.jpg` (34 KB, ritagliato dall'immagine ufficiale).
+  L'autorizzazione della comunità (9/11/2026) copre i rosari e lo studio mobile, **non
+  esplicitamente il marchio**: una riga di email a Radio Maria chiude la questione.
+
 ## Pubblicare
 
 ```bash

@@ -108,6 +108,7 @@ FOOTER = f"""<footer>
           <li><a href="{PET}">Petizione</a></li>
           <li><a href="{PRE}">Preghiere per i Padri</a></li>
           <li><a href="https://app.regeomaria.net">Le nostre app</a></li>
+          <li><a href="preghiera.html#diretta">Radio Maria in diretta</a></li>
           <li><a href="privacy.html">Privacy e cookie</a></li>
           <li><a href="mailto:{MAIL}">{MAIL}</a></li>
         </ul>
@@ -875,6 +876,24 @@ PREGHIERA = f"""
   </div>
 </section>
 
+<section class="live" id="diretta">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Radio Maria · in diretta</p>
+      <h2>La radio accesa, giorno e notte</h2>
+      <p class="lead">Radio Maria trasmette ventiquattro ore su ventiquattro: il Rosario della sera, la Santa Messa, la catechesi di Padre Livio, le telefonate degli ascoltatori. È la stessa voce da cui vengono le registrazioni di questa pagina.</p>
+      <div class="player">
+        <p class="onair"><i></i>Diretta</p>
+        <audio controls preload="none" aria-label="Diretta di Radio Maria" src="https://dreamsiteradiocp4.com/proxy/rmitaliamontecarlo?mp=/stream"></audio>
+        <p class="note">L'audio arriva dalla diretta di Radio Maria e non si collega finché non premi play. Se il lettore non parte, <a href="https://www.radiomaria.it/ascolta-la-diretta" target="_blank" rel="noopener">ascolta dal sito di Radio Maria</a>.</p>
+      </div>
+    </div>
+    <figure class="logos">
+      <img src="assets/img/radio-maria.jpg" alt="Marchio di Radio Maria: il volto della Madonna nel tondo e la scritta con il globo">
+    </figure>
+  </div>
+</section>
+
 <section class="hours tight">
   <div class="wrap">
     <p class="note">Registrazioni audio: Radio Maria. Se trovi un file che non si apre, scrivi a <a href="mailto:{MAIL}">{MAIL}</a>.</p>
@@ -893,8 +912,8 @@ PAGES = [
      "Orari e calendario dell'Adorazione eucaristica a Maria Madre della Chiesa, Torino: ogni venerdì dalle 9:00 alle 18:00, primo giovedì del mese.",
      "adorazione.html", ADORAZIONE, "Adorazione eucaristica", "Ogni venerdì il Santissimo è esposto dalle 9:00 alle 18:00."),
     ("preghiera.html", "Preghiera — IVE a Torino",
-     "Il Santo Rosario in audio (misteri gaudiosi, luminosi, dolorosi e gloriosi) e le preghiere della comunità IVE a Torino.",
-     "preghiera.html", PREGHIERA, "Preghiera", "Il Rosario in audio, per l'Adorazione e per la famiglia."),
+     "Il Santo Rosario in audio (misteri gaudiosi, luminosi, dolorosi e gloriosi), la diretta di Radio Maria e le preghiere della comunità IVE a Torino.",
+     "preghiera.html", PREGHIERA, "Preghiera", "Il Rosario in audio e la diretta di Radio Maria."),
     ("orari.html", "Orari e Messe — IVE a Torino",
      "Orari di Sante Messe, Adorazione e confessioni della parrocchia Maria Madre della Chiesa, via Baltimora 85, Torino.",
      "orari.html", ORARI, "Orari e Messe", "Parrocchia Maria Madre della Chiesa, via Baltimora 85."),
