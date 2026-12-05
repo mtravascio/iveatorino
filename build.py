@@ -141,7 +141,7 @@ def page(slug, title, desc, active, body, hero_title=None, hero_sub=None):
 
 PROCESS = """
     <div class="event">
-      <img src="assets/img/processione-immacolata.jpg" alt="Locandina della processione della Madonna dell'8 dicembre 2026: la Madonna in preghiera del Sassoferrato e la processione per le vie di Torino, con la Mole Antonelliana">
+      <img src="assets/img/processione-8-dicembre-2026.jpg" alt="Locandina della processione della Madonna dell'8 dicembre 2026: la Madonna in preghiera del Sassoferrato e la processione per le vie di Torino, con la Mole Antonelliana">
       <div>
         <p class="kicker">Solennità dell'Immacolata · Ingresso libero</p>
         <h3>Processione della Madonna</h3>
@@ -150,7 +150,7 @@ PROCESS = """
           <div><b>Martedì 8 dicembre 2026</b>S. Messa ore 10:30, a seguire la processione</div>
           <div><b>Via Baltimora 85</b>Chiesa Maria Madre della Chiesa, Torino</div>
         </div>
-        <p class="note" style="margin-top:16px">Non serve iscrizione. Per la stampa: <a href="assets/pdf/locandina-processione-immacolata-2026.pdf">scarica la locandina in A4 (PDF)</a>.</p>
+        <p class="note" style="margin-top:16px">Non serve iscrizione. Per la stampa: <a href="assets/pdf/locandina-processione-8-dicembre-2026.pdf">scarica la locandina in A4 (PDF)</a>.</p>
       </div>
     </div>
 """

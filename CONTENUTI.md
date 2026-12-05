@@ -57,7 +57,7 @@ Formato: JPG, lato lungo almeno 2000 px, sotto i 300 KB per foto.
 ## 4. Eventi (pagina `eventi.html`)
 
 In cima c'è la **processione della Madonna dell'8 dicembre 2026** (locandina in
-`assets/img/processione-immacolata.jpg`, PDF in `assets/pdf/locandina-processione-immacolata-2026.pdf`),
+`assets/img/processione-8-dicembre-2026.jpg`, PDF in `assets/pdf/locandina-processione-8-dicembre-2026.pdf`),
 annunciata anche dalla barra in evidenza in home. Il blocco è la costante `PROCESS` in
 `build.py`, usata sia in home sia in `eventi.html`.
 
