@@ -56,8 +56,13 @@ Formato: JPG, lato lungo almeno 2000 px, sotto i 300 KB per foto.
 
 ## 4. Eventi (pagina `eventi.html`)
 
-La locandina di «L'universo: caso o progetto?» è al suo posto. Dopo l'11 dicembre va
-spostata nell'archivio e sostituita con il cartellone successivo. Per ogni evento
+In cima c'è la **processione della Madonna dell'8 dicembre 2026** (locandina in
+`assets/img/processione-immacolata.jpg`, PDF in `assets/pdf/locandina-processione-immacolata-2026.pdf`),
+annunciata anche dalla barra in evidenza in home. Il blocco è la costante `PROCESS` in
+`build.py`, usata sia in home sia in `eventi.html`.
+
+Dopo l'8 dicembre: spostare la scheda nell'archivio e togliere la barra `NOTICE` dalla home.
+Lo stesso vale per «L'universo: caso o progetto?» dopo l'11 dicembre. Per ogni evento
 servono: titolo, date, orario, luogo, una riga di descrizione, se serve iscrizione.
 
 ## 5. Newsletter e contatti
