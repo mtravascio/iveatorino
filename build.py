@@ -139,6 +139,30 @@ def page(slug, title, desc, active, body, hero_title=None, hero_sub=None):
     out += body + "\n</main>\n" + FOOTER
     return out
 
+PROCESS = """
+    <div class="event">
+      <img src="assets/img/processione-immacolata.jpg" alt="Locandina della processione della Madonna dell'8 dicembre 2026: la Madonna in preghiera del Sassoferrato e la processione per le vie di Torino, con la Mole Antonelliana">
+      <div>
+        <p class="kicker">Solennità dell'Immacolata · Ingresso libero</p>
+        <h3>Processione della Madonna</h3>
+        <p>Martedì 8 dicembre, dopo la Santa Messa delle 10:30, si esce insieme dalla chiesa: l'immagine della Madonna percorre le vie del quartiere tra canti e preghiera, come si fa da sempre nelle solennità mariane. Un gesto semplice e antico, a cui è invitata tutta la città.</p>
+        <div class="when">
+          <div><b>Martedì 8 dicembre 2026</b>S. Messa ore 10:30, a seguire la processione</div>
+          <div><b>Via Baltimora 85</b>Chiesa Maria Madre della Chiesa, Torino</div>
+        </div>
+        <p class="note" style="margin-top:16px">Non serve iscrizione. Per la stampa: <a href="assets/pdf/locandina-processione-immacolata-2026.pdf">scarica la locandina in A4 (PDF)</a>.</p>
+      </div>
+    </div>
+"""
+
+NOTICE = """
+<div class="notice">
+  <div class="wrap">
+    <p><b>Martedì 8 dicembre · Solennità dell'Immacolata</b> — S. Messa alle 10:30, a seguire la processione della Madonna per le vie della città.</p>
+    <a href="eventi.html">Locandina e dettagli</a>
+  </div>
+</div>
+"""
 
 HOME = f"""
 <div class="hero" id="top">
@@ -173,13 +197,14 @@ HOME = f"""
       </div>
       <div class="fact">
         <div class="k">Prossimo appuntamento</div>
-        <p class="v">«L'universo:<br>caso o progetto?»</p>
-        <div class="n">Venerdì 13 novembre, ore 21:00</div>
-        <a class="more" href="eventi.html">Tutti gli eventi</a>
+        <p class="v">Processione<br>della Madonna</p>
+        <div class="n">Martedì 8 dicembre, ore 10:30</div>
+        <a class="more" href="eventi.html">Locandina e dettagli</a>
       </div>
     </div>
   </div>
 </div>
+{NOTICE}
 
 <section id="comunita">
   <div class="wrap split">
@@ -266,6 +291,8 @@ HOME = f"""
   <div class="wrap">
     <p class="eyebrow">Vita della comunità</p>
     <h2 style="margin-bottom:52px">Prossimi appuntamenti</h2>
+{PROCESS}
+    <hr class="sep">
     <div class="event">
       <img src="assets/img/evento.jpg" alt="Locandina dell'incontro «L'universo: caso o progetto?»">
       <div>
@@ -540,7 +567,9 @@ EVENTI = f"""
   <div class="wrap">
     <p class="eyebrow">Vita della comunità</p>
     <h2>Prossimi appuntamenti</h2>
-    <div class="event" style="margin-top:52px">
+    <div style="margin-top:52px">{PROCESS}</div>
+    <hr class="sep">
+    <div class="event">
       <img src="assets/img/evento.jpg" alt="Locandina dell'incontro «L'universo: caso o progetto?»">
       <div>
         <p class="kicker">Cinque serate · Ingresso libero · Ore 21:00</p>
