@@ -64,8 +64,10 @@ TOPBAR = f"""<div class="topbar">
 """
 
 def header(active):
+    # Niente backslash dentro l'f-string (errore di sintassi sotto Python < 3.12):
+    # la classe si calcola prima, così il file compila con qualunque Python 3.
     links = "".join(
-        f'<a href="{href}"{" class=\"on\"" if href == active else ""}>{label}</a>'
+        '<a href="%s"%s>%s</a>' % (href, ' class="on"' if href == active else "", label)
         for href, label in NAV
     )
     return f"""<header>
