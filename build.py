@@ -800,6 +800,20 @@ FORMAZIONE = f"""
 <section class="tight">
   <div class="wrap">
     <div class="prose" style="max-width:74ch">
+      <p class="eyebrow">Rege o Maria</p>
+      <h2>La consacrazione a Maria, trentatré giorni alla volta</h2>
+      <p class="lead">Il percorso di consacrazione a Gesù per Maria secondo san Luigi Maria Grignion
+      de Montfort: le meditazioni giorno per giorno, i canti e le preghiere, in italiano, inglese,
+      spagnolo, francese e portoghese. È l'app dell'Istituto, e si apre direttamente nel browser —
+      anche dal telefono, senza installare niente.</p>
+      <p><a class="btn btn-line" href="https://webapp.regeomaria.net">Apri Rege o Maria</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="prose" style="max-width:74ch">
       <p class="eyebrow">Esercizi Spirituali</p>
       <h2>Gli esercizi di sant'Ignazio, giorno per giorno</h2>
       <p class="lead">I percorsi ignaziani guidati: le catechesi video, le meditazioni audio per la
