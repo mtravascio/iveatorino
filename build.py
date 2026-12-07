@@ -110,6 +110,7 @@ FOOTER = f"""<footer>
           <li><a href="https://www.regeomaria.net">Rege o Maria — il sito</a></li>
           <li><a href="https://webapp.regeomaria.net">Rege o Maria nel browser</a></li>
           <li><a href="https://app.regeomaria.net">Le app per Android e iOS</a></li>
+          <li><a href="https://esercizi.regeomaria.net">Esercizi Spirituali di sant'Ignazio</a></li>
           <li><a href="preghiera.html#diretta">Radio Maria in diretta</a></li>
           <li><a href="privacy.html">Privacy e cookie</a></li>
           <li><a href="mailto:{MAIL}">{MAIL}</a></li>
@@ -791,6 +792,19 @@ FORMAZIONE = f"""
     <h2 style="margin-bottom:34px">Manuali e sussidi</h2>
     {doc_grid(DOCS, 2)}
     <p class="note" style="margin-top:26px">I testi sono pubblicati con il permesso dell'Istituto del Verbo Incarnato. Se un file non si apre o trovi un errore, scrivi a <a href="mailto:{MAIL}">{MAIL}</a>.</p>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="prose" style="max-width:74ch">
+      <p class="eyebrow">Esercizi Spirituali</p>
+      <h2>Gli esercizi di sant'Ignazio, giorno per giorno</h2>
+      <p class="lead">I percorsi ignaziani guidati: le catechesi video, le meditazioni audio per la
+      notte, i testi dei padri e la biblioteca delle preghiere in PDF. È l'app dell'Istituto, e si
+      apre direttamente nel browser — anche dal telefono, senza installare niente.</p>
+      <p><a class="btn btn-line" href="https://esercizi.regeomaria.net">Apri gli Esercizi Spirituali</a></p>
+    </div>
   </div>
 </section>
 
