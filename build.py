@@ -148,14 +148,14 @@ PROCESS = """
     <div class="event">
       <img src="assets/img/processione-8-dicembre-2026.jpg" alt="Locandina della processione della Madonna dell'8 dicembre 2026: la Madonna in preghiera del Sassoferrato e la processione per le vie di Torino, con la Mole Antonelliana">
       <div>
-        <p class="kicker">Solennità dell'Immacolata · Ingresso libero</p>
+        <p class="kicker">8 dicembre 2026 · Solennità dell'Immacolata</p>
         <h3>Processione della Madonna</h3>
-        <p>Martedì 8 dicembre, dopo la Santa Messa delle 10:30, si esce insieme dalla chiesa: l'immagine della Madonna percorre le vie del quartiere tra canti e preghiera, come si fa da sempre nelle solennità mariane. Un gesto semplice e antico, a cui è invitata tutta la città.</p>
+        <p>Martedì 8 dicembre, dopo la Santa Messa delle 10:30, si è usciti insieme dalla chiesa: l'immagine della Madonna ha percorso le vie del quartiere tra canti e preghiera, come si fa da sempre nelle solennità mariane. Un gesto semplice e antico, a cui è invitata tutta la città.</p>
         <div class="when">
           <div><b>Martedì 8 dicembre 2026</b>S. Messa ore 10:30, a seguire la processione</div>
           <div><b>Via Baltimora 85</b>Chiesa Maria Madre della Chiesa, Torino</div>
         </div>
-        <p class="note" style="margin-top:16px">Non serve iscrizione. Per la stampa: <a href="assets/pdf/locandina-processione-8-dicembre-2026.pdf">scarica la locandina in A4 (PDF)</a>.</p>
+        <p class="note" style="margin-top:16px">Locandina per la stampa: <a href="assets/pdf/locandina-processione-8-dicembre-2026.pdf">scarica l'A4 in PDF</a>.</p>
       </div>
     </div>
 """
@@ -163,8 +163,8 @@ PROCESS = """
 NOTICE = """
 <div class="notice">
   <div class="wrap">
-    <p><b>Martedì 8 dicembre · Solennità dell'Immacolata</b> — S. Messa alle 10:30, a seguire la processione della Madonna per le vie della città.</p>
-    <a href="eventi.html">Locandina e dettagli</a>
+    <p><b>L'Adorazione eucaristica continua ogni venerdì</b> — dalle 9:00 alle 18:00, con il Santissimo esposto. Si può prenotare la propria ora.</p>
+    <a href="adorazione.html">Calendario e turni</a>
   </div>
 </div>
 """
@@ -201,10 +201,10 @@ HOME = f"""
         <div class="n">Confessioni 17:45 – 18:20</div>
       </div>
       <div class="fact">
-        <div class="k">Prossimo appuntamento</div>
-        <p class="v">Processione<br>della Madonna</p>
-        <div class="n">Martedì 8 dicembre, ore 10:30</div>
-        <a class="more" href="eventi.html">Locandina e dettagli</a>
+        <div class="k">Restiamo in contatto</div>
+        <p class="v">Canale<br>WhatsApp</p>
+        <div class="n">Avvisi, appuntamenti e intenzioni di preghiera</div>
+        <a class="more" href="{WA}">Segui il canale</a>
       </div>
     </div>
   </div>
@@ -288,28 +288,6 @@ HOME = f"""
         </tbody>
       </table>
       <p class="scrollhint">Scorri per vedere tutte le colonne →</p>
-    </div>
-  </div>
-</section>
-
-<section id="eventi">
-  <div class="wrap">
-    <p class="eyebrow">Vita della comunità</p>
-    <h2 style="margin-bottom:52px">Prossimi appuntamenti</h2>
-{PROCESS}
-    <hr class="sep">
-    <div class="event">
-      <img src="assets/img/evento.jpg" alt="Locandina dell'incontro «L'universo: caso o progetto?»">
-      <div>
-        <p class="kicker">Cinque serate · Ingresso libero</p>
-        <h3>«L'universo: caso o progetto?»</h3>
-        <p>Cinque serate in anteprima per indagare le leggi della natura, la scienza e il codice segreto alla radice di ciò che esiste. Un percorso aperto a tutti, credenti e non.</p>
-        <div class="when">
-          <div><b>13 · 20 · 27 novembre</b>e 4 · 11 dicembre</div>
-          <div><b>Ore 21:00</b>Parrocchia M2C, via Baltimora 85</div>
-        </div>
-        <p style="margin-top:18px"><a class="btn btn-line" href="eventi.html">Dettagli</a></p>
-      </div>
     </div>
   </div>
 </section>
@@ -568,32 +546,11 @@ ORARI = f"""
 """
 
 EVENTI = f"""
-<section>
-  <div class="wrap">
-    <p class="eyebrow">Vita della comunità</p>
-    <h2>Prossimi appuntamenti</h2>
-    <div style="margin-top:52px">{PROCESS}</div>
-    <hr class="sep">
-    <div class="event">
-      <img src="assets/img/evento.jpg" alt="Locandina dell'incontro «L'universo: caso o progetto?»">
-      <div>
-        <p class="kicker">Cinque serate · Ingresso libero · Ore 21:00</p>
-        <h3>«L'universo: caso o progetto?»</h3>
-        <p>Cinque serate in anteprima per indagare le leggi della natura, la scienza e il codice segreto alla radice di ciò che esiste. Un percorso aperto a tutti, credenti e non, a cura della parrocchia con gli amici di «Verso l'Alto».</p>
-        <div class="when">
-          <div><b>13 · 20 · 27 novembre</b>e 4 · 11 dicembre</div>
-          <div><b>Parrocchia M2C</b>Via Baltimora 85, Torino</div>
-        </div>
-        <p class="note">Non serve iscrizione. Per informazioni: <a href="mailto:{MAIL}">{MAIL}</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="hours">
   <div class="wrap">
     <p class="eyebrow">Ogni settimana</p>
     <h2>Appuntamenti fissi</h2>
+    <p class="lead" style="max-width:64ch;margin-top:12px">La vita della comunità ha un ritmo che non cambia: è questa la parte del calendario su cui puoi contare sempre.</p>
     <div class="doors" style="margin-top:36px">
       <div class="door">
         <h3>Adorazione</h3>
@@ -614,11 +571,37 @@ EVENTI = f"""
   </div>
 </section>
 
-<section class="hours">
+<section class="tight">
   <div class="wrap">
-    <p class="eyebrow">Terzo Ordine · Eventi nazionali</p>
-    <h2>Novembre 2026</h2>
-    <p class="lead" style="max-width:64ch;margin-bottom:14px">Due appuntamenti del Terzo Ordine Secolare aperti anche agli amici, a Montefiascone (VT), nel santuario di San Flaviano.</p>
+    <p class="eyebrow">Vita della comunità</p>
+    <h2>Prossimi appuntamenti</h2>
+    <p class="lead" style="max-width:62ch;margin-top:14px">In questo momento non ci sono iniziative in calendario. Quando ci sarà qualcosa — una serata, una solennità, un ritiro — lo trovi qui e sul canale WhatsApp.</p>
+    <p style="margin-top:24px"><a class="btn btn-primary" href="{WA}">Segui il canale WhatsApp</a>&nbsp; <a class="btn btn-line" href="#archivio">Appuntamenti passati</a></p>
+  </div>
+</section>
+
+<section class="hours" id="archivio">
+  <div class="wrap">
+    <p class="eyebrow">Archivio</p>
+    <h2>Appuntamenti passati</h2>
+    <p class="lead" style="max-width:62ch">Le locandine e i resoconti degli incontri già svolti restano qui, così chi arriva dopo può farsi un'idea di cosa si fa in parrocchia.</p>
+    <div style="margin-top:44px">{PROCESS}</div>
+    <hr class="sep">
+    <div class="event">
+      <img src="assets/img/evento.jpg" alt="Locandina dell'incontro «L'universo: caso o progetto?»">
+      <div>
+        <p class="kicker">13 novembre – 11 dicembre 2026 · Cinque serate</p>
+        <h3>«L'universo: caso o progetto?»</h3>
+        <p>Cinque serate in anteprima per indagare le leggi della natura, la scienza e il codice segreto alla radice di ciò che esiste. Un percorso aperto a tutti, credenti e non, a cura della parrocchia con gli amici di «Verso l'Alto».</p>
+        <div class="when">
+          <div><b>13 · 20 · 27 novembre</b>e 4 · 11 dicembre 2026, ore 21:00</div>
+          <div><b>Parrocchia M2C</b>Via Baltimora 85, Torino</div>
+        </div>
+      </div>
+    </div>
+    <hr class="sep">
+    <p class="kicker" style="margin-top:40px">Terzo Ordine · Montefiascone (VT)</p>
+    <h3 style="margin-bottom:22px">Novembre 2026</h3>
     <div class="twoup">
       <figure class="poster">
         <img src="assets/img/locandina-ritiro.jpg" alt="Locandina del Ritiro di Formazione Nazionale del Terzo Ordine, 20-22 novembre 2026">
@@ -629,16 +612,7 @@ EVENTI = f"""
         <figcaption><b>Solennità di Cristo Re</b>22 novembre 2026 · Seminario «Marco Antonio Barbarigo»</figcaption>
       </figure>
     </div>
-    <p class="note" style="margin-top:26px">Iscrizioni e quota: i riferimenti sono in locandina. Per organizzarci con l'andata da Torino scrivi a <a href="mailto:{MAIL}">{MAIL}</a>.</p>
-  </div>
-</section>
-
-<section class="tight">
-  <div class="wrap">
-    <p class="eyebrow">Archivio</p>
-    <h2 style="margin-bottom:18px">Appuntamenti passati</h2>
-    <p class="lead" style="max-width:62ch">Le locandine e i resoconti degli incontri già svolti restano qui, così chi arriva dopo può farsi un'idea di cosa si fa in parrocchia.</p>
-    <p class="note">Nessun evento archiviato: è lo spazio da riempire con le prime tre o quattro schede.</p>
+    <p class="note" style="margin-top:26px">Per organizzarci con l'andata da Torino scrivi a <a href="mailto:{MAIL}">{MAIL}</a>.</p>
   </div>
 </section>
 """

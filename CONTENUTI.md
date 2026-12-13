@@ -56,14 +56,21 @@ Formato: JPG, lato lungo almeno 2000 px, sotto i 300 KB per foto.
 
 ## 4. Eventi (pagina `eventi.html`)
 
-In cima c'è la **processione della Madonna dell'8 dicembre 2026** (locandina in
-`assets/img/processione-8-dicembre-2026.jpg`, PDF in `assets/pdf/locandina-processione-8-dicembre-2026.pdf`),
-annunciata anche dalla barra in evidenza in home. Il blocco è la costante `PROCESS` in
-`build.py`, usata sia in home sia in `eventi.html`.
+In cima stanno gli **appuntamenti fissi** (Adorazione, Messe, Confessioni), che non
+scadono. Sotto, «Prossimi appuntamenti»: finché non c'è nulla in calendario mostra uno
+stato vuoto con il rimando al canale WhatsApp. Le schede degli eventi svolti stanno in
+«Appuntamenti passati» (`id="archivio"`).
 
-Dopo l'8 dicembre: spostare la scheda nell'archivio e togliere la barra `NOTICE` dalla home.
-Lo stesso vale per «L'universo: caso o progetto?» dopo l'11 dicembre. Per ogni evento
-servono: titolo, date, orario, luogo, una riga di descrizione, se serve iscrizione.
+La scheda della **processione della Madonna dell'8 dicembre 2026** è già in archivio
+(locandina in `assets/img/processione-8-dicembre-2026.jpg`, PDF in
+`assets/pdf/locandina-processione-8-dicembre-2026.pdf`): è la costante `PROCESS` in
+`build.py`, usata solo da `eventi.html`. Anche «L'universo: caso o progetto?»
+(13 novembre – 11 dicembre 2026) e le due locandine del Terzo Ordine a Montefiascone
+sono in archivio.
+
+Per un nuovo evento: rimettere la scheda in «Prossimi appuntamenti» (togliendo lo stato
+vuoto) e, se è il caso, rimettere la barra `NOTICE` in home. Per ogni evento servono:
+titolo, date, orario, luogo, una riga di descrizione, se serve iscrizione.
 
 ## 5. Newsletter e contatti
 
